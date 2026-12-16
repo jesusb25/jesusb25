@@ -47,9 +47,8 @@ I am passionate about building systems at scale that make everyday life easier a
 ## Currently Learning
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 
-I'm currently learning **Java** and **Spring Boot** to deepen my backend engineering skills.
+I'm currently learning **Java** to deepen my backend engineering skills.
 
 ---
 
